@@ -3,7 +3,7 @@
  "package": "gliner2",
  "version": "1.0.0",
  "title": "مكتبة gliner2 للغة APL",
- "description": "مكتبة gliner2 للغة APL. كلمات عربية للغة APL تلف حزمة gliner2.",
+ "description": "استخراج المعلومات وتصنيف النصوص بمخططات بأسماء عربية: بناء المخططات وتطبيقها.",
  "entry": "gliner2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
